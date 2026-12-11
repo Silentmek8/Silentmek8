@@ -8,7 +8,7 @@ I believe that true web development is incomplete without securing it. I bridge 
 
 * 🌍  I'm based in Berlin
 * ✉️  You can contact me at [info@alaa-almekdad.de](mailto:info@alaa-almekdad.de)
-* 🚀  I'm currently working on [Oranien Clean](http://https://oranien-clean.de/)
+* 🚀  I'm currently working on [Oranien Clean](https://oranien-clean.de/)
 * 🧠  I'm currently learning Advanced Web Security & Modern Web Frameworks
 * 👥  I'm looking to collaborate on Open-source security tools & innovative web projects
 
